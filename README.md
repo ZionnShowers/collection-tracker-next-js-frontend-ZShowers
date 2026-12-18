@@ -2,5 +2,7 @@
 - 12/18/2026
 - Collection Tracker
 - We had to make two projects, one in C# for the api, and the other in Next JS for the frontend. We had to make a website based on a topic of our choice and create a list of those items, while trying to add components from shadcn to make it.
-- Reviewer:
-- Review: 
+- Reviewer: Callen Thomason
+- Review: At first glance everything works as intended with tour website. The delete properly deletes, add increases the counter and played today can be switched. When you add a game is takes you back to the home screen as it should. You loading and error messages show up properly. The back button works nicely, but is kind of unnecessary. Their and add game button and back button, but the nav bar kind of makes the obsolete. I would also consider have the nav bar indicate what screen you are looking at by changing the buttons. Also games List remains at the top of the screen even when your on the add game menu, kind of confusing. You can set times played to a negative number which doesn't really make sense for the context of the data. I would set the minimum to 0; 
+
+-Looking at your code you should definitely consider making some of your own components, just for the separation of interests. Everything is hardcoded in the pages and layout, which we've been told is not best practice. We dont want our pages to be "use client". Your types and dataServices look good though. Overall good job completing the project, but I would definitely take some time to make some components. 
