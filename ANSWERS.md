@@ -1,0 +1,2 @@
+1. Once the button is clicked, it calls the const switch in the same directory, which makes the dataservices call the function from the API's controller. The controller then goes in order to service interface to service to activate the function, which then goes to repository interface to repository save the changes. It then goes back to the frontend to tell it that the function is done and the changes can be saved.
+2. CORS didn't have permission to send data to vercel's, so an added link for vercel's page must be added to work properly
